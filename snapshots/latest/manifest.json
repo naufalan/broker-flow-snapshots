@@ -1,8 +1,8 @@
 {
   "schema_version": "broker-monitor.snapshot-manifest.v1",
   "status": "READY",
-  "fetched_at": "2026-12-08T15:13:42Z",
-  "market_date": "2026-12-08",
+  "fetched_at": "2026-12-09T15:13:38Z",
+  "market_date": "2026-12-09",
   "source": "https://broker-monitor-poc.pemudatersesat.workers.dev",
   "batch_count": 3,
   "ticker_count": 12,
