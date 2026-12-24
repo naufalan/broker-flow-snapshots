@@ -1,7 +1,7 @@
 {
   "schema_version": "broker-monitor.report.v3",
-  "generated_at": "2026-12-23T15:14:09.511Z",
-  "market_date": "2026-12-23",
+  "generated_at": "2026-12-24T15:14:07.615Z",
+  "market_date": "2026-12-24",
   "source_strategy": "hybrid_arjum_primary_pluang_enrichment",
   "refresh": true,
   "batching": {
@@ -42,19 +42,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-20",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-17",
-          "raw_start_before_tracking_floor": "2026-12-17",
-          "end": "2026-12-23",
+          "start": "2026-12-18",
+          "raw_start_before_tracking_floor": "2026-12-18",
+          "end": "2026-12-24",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-23",
-          "end": "2026-12-23",
+          "start": "2026-12-24",
+          "end": "2026-12-24",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -82,19 +82,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 52559500,
-            "sval": 234332500,
-            "nval": -181773000,
-            "nvol": -198600,
-            "bfrq": 37,
-            "sfrq": 66,
-            "net_value_intensity": -0.6335938262482049
+            "bval": 23188000,
+            "sval": 234240000,
+            "nval": -211052000,
+            "nvol": -230600,
+            "bfrq": 20,
+            "sfrq": 65,
+            "net_value_intensity": -0.8198486567117796
           },
           "today": null,
           "pluang_today_average_price": {
@@ -114,7 +114,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -123,7 +123,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 1562.373572689849,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -177,38 +177,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 19404500,
-            "sval": 11129000,
-            "nval": 8275500,
-            "nvol": 9100,
-            "bfrq": 13,
-            "sfrq": 7,
-            "net_value_intensity": 0.27103017996626655
+            "bval": 17199000,
+            "sval": 7226500,
+            "nval": 9972500,
+            "nvol": 11000,
+            "bfrq": 10,
+            "sfrq": 4,
+            "net_value_intensity": 0.4082823278950277
           },
-          "today": {
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "bval": 368000,
-            "sval": 0,
-            "nval": 368000,
-            "bvol": 400,
-            "svol": 0,
-            "nvol": 400,
-            "bfrq": 1,
-            "sfrq": 0,
-            "net_value_intensity": 1,
-            "side": "BUY",
-            "net_lots": 4,
-            "side_lots": 4,
-            "average_price": 920,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -226,7 +209,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -235,7 +218,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 595.7538014587711,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -292,19 +275,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 29553000,
+            "bval": 20865000,
             "sval": 12676000,
-            "nval": 16877000,
-            "nvol": 18300,
-            "bfrq": 14,
+            "nval": 8189000,
+            "nvol": 8700,
+            "bfrq": 7,
             "sfrq": 13,
-            "net_value_intensity": 0.3996542660257169
+            "net_value_intensity": 0.2441489520288602
           },
           "today": null,
           "pluang_today_average_price": {
@@ -324,7 +307,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -333,7 +316,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 15334.545454545454,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -391,7 +374,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -423,7 +406,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -432,7 +415,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 865.9629030932355,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -486,7 +469,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -510,7 +493,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -519,7 +502,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 1372.4628975265018,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -556,10 +539,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/JECX.svg?date=2026-12-23&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
+        "path": "/api/v1/chart/JECX.svg?date=2026-12-24&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
         "period": {
           "start": "2026-07-20",
-          "end": "2026-12-23"
+          "end": "2026-12-24"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -740,126 +723,26 @@
         }
       ],
       "today_broker_summary": {
-        "top_5_net_buyers": [
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "YJ",
-            "broker_name": "LOTUS ANDALAN SEKURITAS",
-            "side": "BUY",
-            "net_value": 30744000,
-            "net_lots": 336,
-            "gross_side_lots": 336,
-            "side_transaction_count": 26,
-            "gross_side_lots_per_transaction": 12.923076923076923,
-            "net_average_price": 915,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "AK",
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "side": "BUY",
-            "net_value": 368000,
-            "net_lots": 4,
-            "gross_side_lots": 4,
-            "side_transaction_count": 1,
-            "gross_side_lots_per_transaction": 4,
-            "net_average_price": 920,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "KI",
-            "broker_name": "CIPTADANA SEKURITAS ASIA",
-            "side": "BUY",
-            "net_value": 92000,
-            "net_lots": 1,
-            "gross_side_lots": 1,
-            "side_transaction_count": 1,
-            "gross_side_lots_per_transaction": 1,
-            "net_average_price": 920,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
-        "top_5_net_sellers": [
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "XC",
-            "broker_name": "AJAIB SEKURITAS ASIA",
-            "side": "SELL",
-            "net_value": -17000500,
-            "net_lots": -186,
-            "gross_side_lots": 233,
-            "side_transaction_count": 11,
-            "gross_side_lots_per_transaction": 21.181818181818183,
-            "net_average_price": 914.005376344086,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "XL",
-            "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-            "side": "SELL",
-            "net_value": -8508000,
-            "net_lots": -93,
-            "gross_side_lots": 98,
-            "side_transaction_count": 14,
-            "gross_side_lots_per_transaction": 7,
-            "net_average_price": 914.8387096774194,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "BQ",
-            "broker_name": "KOREA INVESTMENT AND SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -4140000,
-            "net_lots": -45,
-            "gross_side_lots": 45,
-            "side_transaction_count": 5,
-            "gross_side_lots_per_transaction": 9,
-            "net_average_price": 920,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "QA",
-            "broker_name": "TUNTUN SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -823500,
-            "net_lots": -9,
-            "gross_side_lots": 9,
-            "side_transaction_count": 1,
-            "gross_side_lots_per_transaction": 9,
-            "net_average_price": 915,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "AZ",
-            "broker_name": "SUCOR SEKURITAS",
-            "side": "SELL",
-            "net_value": -183000,
-            "net_lots": -2,
-            "gross_side_lots": 2,
-            "side_transaction_count": 2,
-            "gross_side_lots_per_transaction": 1,
-            "net_average_price": 915,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
+        "top_5_net_buyers": [],
+        "top_5_net_sellers": [],
         "tracked_brokers_outside_today_top_5": [
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "LG",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "AK",
             "broker_name": null,
             "side": null,
             "net_value": null,
@@ -915,177 +798,9 @@
           }
         ]
       },
-      "today_sellers": [
-        {
-          "broker_code": "XC",
-          "broker_name": "AJAIB SEKURITAS ASIA",
-          "nval": -17000500,
-          "nvol": -18600,
-          "net_lots": -186,
-          "side_lots": 186,
-          "average_price": 914.005376344086,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XL",
-          "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-          "nval": -8508000,
-          "nvol": -9300,
-          "net_lots": -93,
-          "side_lots": 93,
-          "average_price": 914.8387096774194,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "BQ",
-          "broker_name": "KOREA INVESTMENT AND SEKURITAS INDONESIA",
-          "nval": -4140000,
-          "nvol": -4500,
-          "net_lots": -45,
-          "side_lots": 45,
-          "average_price": 920,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "QA",
-          "broker_name": "TUNTUN SEKURITAS INDONESIA",
-          "nval": -823500,
-          "nvol": -900,
-          "net_lots": -9,
-          "side_lots": 9,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AZ",
-          "broker_name": "SUCOR SEKURITAS",
-          "nval": -183000,
-          "nvol": -200,
-          "net_lots": -2,
-          "side_lots": 2,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CC",
-          "broker_name": "MANDIRI SEKURITAS",
-          "nval": -91500,
-          "nvol": -100,
-          "net_lots": -1,
-          "side_lots": 1,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "EP",
-          "broker_name": "MNC SEKURITAS",
-          "nval": -91500,
-          "nvol": -100,
-          "net_lots": -1,
-          "side_lots": 1,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "KK",
-          "broker_name": "PHILLIP SEKURITAS INDONESIA",
-          "nval": -91500,
-          "nvol": -100,
-          "net_lots": -1,
-          "side_lots": 1,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "NI",
-          "broker_name": "BNI SEKURITAS",
-          "nval": -91500,
-          "nvol": -100,
-          "net_lots": -1,
-          "side_lots": 1,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "OD",
-          "broker_name": "BRI DANAREKSA SEKURITAS",
-          "nval": -91500,
-          "nvol": -100,
-          "net_lots": -1,
-          "side_lots": 1,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "today_buyers": [
-        {
-          "broker_code": "YJ",
-          "broker_name": "LOTUS ANDALAN SEKURITAS",
-          "nval": 30744000,
-          "nvol": 33600,
-          "net_lots": 336,
-          "side_lots": 336,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AK",
-          "broker_name": "UBS SEKURITAS INDONESIA",
-          "nval": 368000,
-          "nvol": 400,
-          "net_lots": 4,
-          "side_lots": 4,
-          "average_price": 920,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "KI",
-          "broker_name": "CIPTADANA SEKURITAS ASIA",
-          "nval": 92000,
-          "nvol": 100,
-          "net_lots": 1,
-          "side_lots": 1,
-          "average_price": 920,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "new_nonbaseline_buyers": [
-        {
-          "broker_code": "YJ",
-          "broker_name": "LOTUS ANDALAN SEKURITAS",
-          "nval": 30744000,
-          "nvol": 33600,
-          "net_lots": 336,
-          "side_lots": 336,
-          "average_price": 915,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "KI",
-          "broker_name": "CIPTADANA SEKURITAS ASIA",
-          "nval": 92000,
-          "nvol": 100,
-          "net_lots": 1,
-          "side_lots": 1,
-          "average_price": 920,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
+      "today_sellers": [],
+      "today_buyers": [],
+      "new_nonbaseline_buyers": [],
       "crossing_candidates": [],
       "upstream": {
         "arjum_structural": {
@@ -1178,19 +893,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-17",
-          "raw_start_before_tracking_floor": "2026-12-17",
-          "end": "2026-12-23",
+          "start": "2026-12-18",
+          "raw_start_before_tracking_floor": "2026-12-18",
+          "end": "2026-12-24",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-23",
-          "end": "2026-12-23",
+          "start": "2026-12-24",
+          "end": "2026-12-24",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -1218,38 +933,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 488075000,
-            "sval": 610417800,
-            "nval": -122342800,
-            "nvol": -273100,
-            "bfrq": 215,
-            "sfrq": 304,
-            "net_value_intensity": -0.11137332898313033
+            "bval": 437903000,
+            "sval": 529135200,
+            "nval": -91232200,
+            "nvol": -207700,
+            "bfrq": 190,
+            "sfrq": 274,
+            "net_value_intensity": -0.094341878118155
           },
-          "today": {
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "bval": 34417600,
-            "sval": 218830800,
-            "nval": -184413200,
-            "bvol": 72400,
-            "svol": 462900,
-            "nvol": -390500,
-            "bfrq": 11,
-            "sfrq": 111,
-            "net_value_intensity": -0.7281909777120014,
-            "side": "SELL",
-            "net_lots": -3905,
-            "side_lots": 3905,
-            "average_price": 472.2489116517286,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -1267,7 +965,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -1276,7 +974,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 4707.691896488884,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1336,38 +1034,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 318777000,
-            "sval": 336471400,
-            "nval": -17694400,
-            "nvol": -38500,
-            "bfrq": 125,
-            "sfrq": 148,
-            "net_value_intensity": -0.02700411019698789
+            "bval": 266339000,
+            "sval": 287162800,
+            "nval": -20823800,
+            "nvol": -44800,
+            "bfrq": 114,
+            "sfrq": 133,
+            "net_value_intensity": -0.03762191920604414
           },
-          "today": {
-            "broker_name": "J.P. MORGAN SEKURITAS INDONESIA",
-            "bval": 217700400,
-            "sval": 55064800,
-            "nval": 162635600,
-            "bvol": 454000,
-            "svol": 116200,
-            "nvol": 337800,
-            "bfrq": 83,
-            "sfrq": 8,
-            "net_value_intensity": 0.5962476151649844,
-            "side": "BUY",
-            "net_lots": 3378,
-            "side_lots": 3378,
-            "average_price": 481.45529899348725,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -1385,7 +1066,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -1394,7 +1075,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 380.48832466605484,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1450,38 +1131,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 157636000,
-            "sval": 42421000,
-            "nval": 115215000,
-            "nvol": 239500,
-            "bfrq": 57,
-            "sfrq": 26,
-            "net_value_intensity": 0.57591086540336
+            "bval": 150137400,
+            "sval": 30132600,
+            "nval": 120004800,
+            "nvol": 249500,
+            "bfrq": 52,
+            "sfrq": 21,
+            "net_value_intensity": 0.6656947911466135
           },
-          "today": {
-            "broker_name": "KB VALBURY SEKURITAS",
-            "bval": 62255000,
-            "sval": 2916000,
-            "nval": 59339000,
-            "bvol": 130800,
-            "svol": 6000,
-            "nvol": 124800,
-            "bfrq": 26,
-            "sfrq": 1,
-            "net_value_intensity": 0.9105123444476838,
-            "side": "BUY",
-            "net_lots": 1248,
-            "side_lots": 1248,
-            "average_price": 475.4727564102564,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -1499,7 +1163,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -1508,7 +1172,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 2347.704303339088,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1536,9 +1200,9 @@
             "interpretation": "Repeated two-way trading dominates the period; near flat is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "STRONG_ACCUMULATION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural, recent, and today flows are all positive."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -1562,38 +1226,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 468980800,
-            "sval": 1155290800,
-            "nval": -686310000,
-            "nvol": -1418300,
-            "bfrq": 201,
-            "sfrq": 262,
-            "net_value_intensity": -0.42253401463154316
+            "bval": 385092400,
+            "sval": 499125400,
+            "nval": -114033000,
+            "nvol": -226600,
+            "bfrq": 182,
+            "sfrq": 181,
+            "net_value_intensity": -0.12896483196787037
           },
-          "today": {
-            "broker_name": "INDO PREMIER SEKURITAS",
-            "bval": 148801400,
-            "sval": 130389600,
-            "nval": 18411800,
-            "bvol": 315000,
-            "svol": 273000,
-            "nvol": 42000,
-            "bfrq": 99,
-            "sfrq": 35,
-            "net_value_intensity": 0.06594696820456247,
-            "side": "BUY",
-            "net_lots": 420,
-            "side_lots": 420,
-            "average_price": 438.37619047619046,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -1611,7 +1258,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -1620,7 +1267,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 1586.2021276595744,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1676,7 +1323,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1708,7 +1355,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -1717,7 +1364,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 657.4366294662168,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1752,10 +1399,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KETR.svg?date=2026-12-23&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
+        "path": "/api/v1/chart/KETR.svg?date=2026-12-24&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-23"
+          "end": "2026-12-24"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -1944,178 +1591,64 @@
         }
       ],
       "today_broker_summary": {
-        "top_5_net_buyers": [
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "AZ",
-            "broker_name": "SUCOR SEKURITAS",
-            "side": "BUY",
-            "net_value": 1499927800,
-            "net_lots": 31303,
-            "gross_side_lots": 31303,
-            "side_transaction_count": 118,
-            "gross_side_lots_per_transaction": 265.27966101694915,
-            "net_average_price": 479.1642334600518,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "XL",
-            "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-            "side": "BUY",
-            "net_value": 347425800,
-            "net_lots": 7356,
-            "gross_side_lots": 12296,
-            "side_transaction_count": 426,
-            "gross_side_lots_per_transaction": 28.863849765258216,
-            "net_average_price": 472.3026101141925,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "BK",
-            "broker_name": "J.P. MORGAN SEKURITAS INDONESIA",
-            "side": "BUY",
-            "net_value": 162635600,
-            "net_lots": 3378,
-            "gross_side_lots": 4540,
-            "side_transaction_count": 83,
-            "gross_side_lots_per_transaction": 54.69879518072289,
-            "net_average_price": 481.45529899348725,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "DH",
-            "broker_name": "SINARMAS SEKURITAS",
-            "side": "BUY",
-            "net_value": 82810800,
-            "net_lots": 1757,
-            "gross_side_lots": 1793,
-            "side_transaction_count": 109,
-            "gross_side_lots_per_transaction": 16.44954128440367,
-            "net_average_price": 471.31929425156517,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "PG",
-            "broker_name": "PANCA GLOBAL SEKURITAS",
-            "side": "BUY",
-            "net_value": 70800000,
-            "net_lots": 1500,
-            "gross_side_lots": 1500,
-            "side_transaction_count": 23,
-            "gross_side_lots_per_transaction": 65.21739130434783,
-            "net_average_price": 472,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
-        "top_5_net_sellers": [
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "IF",
-            "broker_name": "SAMUEL SEKURITAS  INDONESIA",
-            "side": "SELL",
-            "net_value": -930635200,
-            "net_lots": -19703,
-            "gross_side_lots": 19703,
-            "side_transaction_count": 1013,
-            "gross_side_lots_per_transaction": 19.45014807502468,
-            "net_average_price": 472.3317261330762,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "NI",
-            "broker_name": "BNI SEKURITAS",
-            "side": "SELL",
-            "net_value": -582135400,
-            "net_lots": -12112,
-            "gross_side_lots": 12965,
-            "side_transaction_count": 9,
-            "gross_side_lots_per_transaction": 1440.5555555555557,
-            "net_average_price": 480.6269815059445,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "AK",
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -184413200,
-            "net_lots": -3905,
-            "gross_side_lots": 4629,
-            "side_transaction_count": 111,
-            "gross_side_lots_per_transaction": 41.7027027027027,
-            "net_average_price": 472.2489116517286,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "CC",
-            "broker_name": "MANDIRI SEKURITAS",
-            "side": "SELL",
-            "net_value": -180783200,
-            "net_lots": -3793,
-            "gross_side_lots": 6185,
-            "side_transaction_count": 82,
-            "gross_side_lots_per_transaction": 75.42682926829268,
-            "net_average_price": 476.62325336145534,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "SQ",
-            "broker_name": "BCA SEKURITAS",
-            "side": "SELL",
-            "net_value": -129711000,
-            "net_lots": -2691,
-            "gross_side_lots": 3533,
-            "side_transaction_count": 43,
-            "gross_side_lots_per_transaction": 82.16279069767442,
-            "net_average_price": 482.0178372352285,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
+        "top_5_net_buyers": [],
+        "top_5_net_sellers": [],
         "tracked_brokers_outside_today_top_5": [
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
-            "broker_code": "CP",
-            "broker_name": "KB VALBURY SEKURITAS",
-            "side": "BUY",
-            "net_value": 59339000,
-            "net_lots": 1248,
-            "gross_side_lots": 1308,
-            "side_transaction_count": 26,
-            "gross_side_lots_per_transaction": 50.30769230769231,
-            "net_average_price": 475.4727564102564,
+            "broker_code": "AK",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "BK",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "CP",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "PD",
-            "broker_name": "INDO PREMIER SEKURITAS",
-            "side": "BUY",
-            "net_value": 18411800,
-            "net_lots": 420,
-            "gross_side_lots": 3150,
-            "side_transaction_count": 99,
-            "gross_side_lots_per_transaction": 31.818181818181817,
-            "net_average_price": 438.37619047619046,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
@@ -2133,287 +1666,9 @@
           }
         ]
       },
-      "today_sellers": [
-        {
-          "broker_code": "IF",
-          "broker_name": "SAMUEL SEKURITAS  INDONESIA",
-          "nval": -930635200,
-          "nvol": -1970300,
-          "net_lots": -19703,
-          "side_lots": 19703,
-          "average_price": 472.3317261330762,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "NI",
-          "broker_name": "BNI SEKURITAS",
-          "nval": -582135400,
-          "nvol": -1211200,
-          "net_lots": -12112,
-          "side_lots": 12112,
-          "average_price": 480.6269815059445,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AK",
-          "broker_name": "UBS SEKURITAS INDONESIA",
-          "nval": -184413200,
-          "nvol": -390500,
-          "net_lots": -3905,
-          "side_lots": 3905,
-          "average_price": 472.2489116517286,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "CC",
-          "broker_name": "MANDIRI SEKURITAS",
-          "nval": -180783200,
-          "nvol": -379300,
-          "net_lots": -3793,
-          "side_lots": 3793,
-          "average_price": 476.62325336145534,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "SQ",
-          "broker_name": "BCA SEKURITAS",
-          "nval": -129711000,
-          "nvol": -269100,
-          "net_lots": -2691,
-          "side_lots": 2691,
-          "average_price": 482.0178372352285,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "EP",
-          "broker_name": "MNC SEKURITAS",
-          "nval": -72778400,
-          "nvol": -152800,
-          "net_lots": -1528,
-          "side_lots": 1528,
-          "average_price": 476.29842931937173,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AI",
-          "broker_name": "KAY HIAN SEKURITAS",
-          "nval": -61555000,
-          "nvol": -127500,
-          "net_lots": -1275,
-          "side_lots": 1275,
-          "average_price": 482.7843137254902,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "HP",
-          "broker_name": "HENAN PUTIHRAI SEKURITAS",
-          "nval": -54460000,
-          "nvol": -113500,
-          "net_lots": -1135,
-          "side_lots": 1135,
-          "average_price": 479.8237885462555,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "MG",
-          "broker_name": "SEMESTA INDOVEST SEKURITAS",
-          "nval": -51273200,
-          "nvol": -105400,
-          "net_lots": -1054,
-          "side_lots": 1054,
-          "average_price": 486.46299810246677,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "OD",
-          "broker_name": "BRI DANAREKSA SEKURITAS",
-          "nval": -18878600,
-          "nvol": -36300,
-          "net_lots": -363,
-          "side_lots": 363,
-          "average_price": 520.0716253443526,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "today_buyers": [
-        {
-          "broker_code": "AZ",
-          "broker_name": "SUCOR SEKURITAS",
-          "nval": 1499927800,
-          "nvol": 3130300,
-          "net_lots": 31303,
-          "side_lots": 31303,
-          "average_price": 479.1642334600518,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XL",
-          "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-          "nval": 347425800,
-          "nvol": 735600,
-          "net_lots": 7356,
-          "side_lots": 7356,
-          "average_price": 472.3026101141925,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "BK",
-          "broker_name": "J.P. MORGAN SEKURITAS INDONESIA",
-          "nval": 162635600,
-          "nvol": 337800,
-          "net_lots": 3378,
-          "side_lots": 3378,
-          "average_price": 481.45529899348725,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "DH",
-          "broker_name": "SINARMAS SEKURITAS",
-          "nval": 82810800,
-          "nvol": 175700,
-          "net_lots": 1757,
-          "side_lots": 1757,
-          "average_price": 471.31929425156517,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PG",
-          "broker_name": "PANCA GLOBAL SEKURITAS",
-          "nval": 70800000,
-          "nvol": 150000,
-          "net_lots": 1500,
-          "side_lots": 1500,
-          "average_price": 472,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CP",
-          "broker_name": "KB VALBURY SEKURITAS",
-          "nval": 59339000,
-          "nvol": 124800,
-          "net_lots": 1248,
-          "side_lots": 1248,
-          "average_price": 475.4727564102564,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "XC",
-          "broker_name": "AJAIB SEKURITAS ASIA",
-          "nval": 32699800,
-          "nvol": 70400,
-          "net_lots": 704,
-          "side_lots": 704,
-          "average_price": 464.48579545454544,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PD",
-          "broker_name": "INDO PREMIER SEKURITAS",
-          "nval": 18411800,
-          "nvol": 42000,
-          "net_lots": 420,
-          "side_lots": 420,
-          "average_price": 438.37619047619046,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "ZP",
-          "broker_name": "MAYBANK SEKURITAS INDONESIA",
-          "nval": 6987200,
-          "nvol": 14400,
-          "net_lots": 144,
-          "side_lots": 144,
-          "average_price": 485.22222222222223,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "KK",
-          "broker_name": "PHILLIP SEKURITAS INDONESIA",
-          "nval": 5126000,
-          "nvol": 10500,
-          "net_lots": 105,
-          "side_lots": 105,
-          "average_price": 488.1904761904762,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "new_nonbaseline_buyers": [
-        {
-          "broker_code": "AZ",
-          "broker_name": "SUCOR SEKURITAS",
-          "nval": 1499927800,
-          "nvol": 3130300,
-          "net_lots": 31303,
-          "side_lots": 31303,
-          "average_price": 479.1642334600518,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XL",
-          "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-          "nval": 347425800,
-          "nvol": 735600,
-          "net_lots": 7356,
-          "side_lots": 7356,
-          "average_price": 472.3026101141925,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "DH",
-          "broker_name": "SINARMAS SEKURITAS",
-          "nval": 82810800,
-          "nvol": 175700,
-          "net_lots": 1757,
-          "side_lots": 1757,
-          "average_price": 471.31929425156517,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PG",
-          "broker_name": "PANCA GLOBAL SEKURITAS",
-          "nval": 70800000,
-          "nvol": 150000,
-          "net_lots": 1500,
-          "side_lots": 1500,
-          "average_price": 472,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XC",
-          "broker_name": "AJAIB SEKURITAS ASIA",
-          "nval": 32699800,
-          "nvol": 70400,
-          "net_lots": 704,
-          "side_lots": 704,
-          "average_price": 464.48579545454544,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
+      "today_sellers": [],
+      "today_buyers": [],
+      "new_nonbaseline_buyers": [],
       "crossing_candidates": [],
       "upstream": {
         "arjum_structural": {
@@ -2506,19 +1761,19 @@
       "horizons": {
         "structural": {
           "start": "2026-06-09",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-17",
-          "raw_start_before_tracking_floor": "2026-12-17",
-          "end": "2026-12-23",
+          "start": "2026-12-18",
+          "raw_start_before_tracking_floor": "2026-12-18",
+          "end": "2026-12-24",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-23",
-          "end": "2026-12-23",
+          "start": "2026-12-24",
+          "end": "2026-12-24",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -2546,38 +1801,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 30334300100,
-            "sval": 28727382200,
-            "nval": 1606917900,
-            "nvol": 26389900,
-            "bfrq": 20446,
-            "sfrq": 17228,
-            "net_value_intensity": 0.027207452233374667
+            "bval": 27480204300,
+            "sval": 26805622100,
+            "nval": 674582200,
+            "nvol": 9020900,
+            "bfrq": 18193,
+            "sfrq": 15778,
+            "net_value_intensity": 0.012426488546557339
           },
-          "today": {
-            "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-            "bval": 3560551300,
-            "sval": 4877817700,
-            "nval": -1317266400,
-            "bvol": 64596700,
-            "svol": 88283700,
-            "nvol": -23687000,
-            "bfrq": 2884,
-            "sfrq": 2678,
-            "net_value_intensity": -0.15610438462693443,
-            "side": "SELL",
-            "net_lots": -236870,
-            "side_lots": 236870,
-            "average_price": 55.61136488369148,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -2595,7 +1833,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -2604,7 +1842,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 104.33184257796538,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2634,9 +1872,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "EARLY_DISTRIBUTION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -2660,38 +1898,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 7931412300,
-            "sval": 6918075600,
-            "nval": 1013336700,
-            "nvol": 17589000,
-            "bfrq": 4851,
-            "sfrq": 3845,
-            "net_value_intensity": 0.06824051487997777
+            "bval": 7337302600,
+            "sval": 6360946000,
+            "nval": 976356600,
+            "nvol": 16877700,
+            "bfrq": 4380,
+            "sfrq": 3534,
+            "net_value_intensity": 0.07127601699388052
           },
-          "today": {
-            "broker_name": "AJAIB SEKURITAS ASIA",
-            "bval": 1252618200,
-            "sval": 691674200,
-            "nval": 560944000,
-            "bvol": 22634000,
-            "svol": 12639400,
-            "nvol": 9994600,
-            "bfrq": 883,
-            "sfrq": 429,
-            "net_value_intensity": 0.28850804539481817,
-            "side": "BUY",
-            "net_lots": 99946,
-            "side_lots": 99946,
-            "average_price": 56.12470734196466,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -2709,7 +1930,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -2718,7 +1939,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 138.99684298283879,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2746,9 +1967,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "STRONG_ACCUMULATION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural, recent, and today flows are all positive."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -2772,38 +1993,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 626845200,
-            "sval": 683505800,
-            "nval": -56660600,
-            "nvol": -928600,
-            "bfrq": 101,
-            "sfrq": 142,
-            "net_value_intensity": -0.04324078052369174
+            "bval": 626712700,
+            "sval": 543397500,
+            "nval": 83315200,
+            "nvol": 1720000,
+            "bfrq": 99,
+            "sfrq": 93,
+            "net_value_intensity": 0.07120286619157751
           },
-          "today": {
-            "broker_name": "PANIN SEKURITAS TBK.",
-            "bval": 69207700,
-            "sval": 29066100,
-            "nval": 40141600,
-            "bvol": 1263200,
-            "svol": 536100,
-            "nvol": 727100,
-            "bfrq": 25,
-            "sfrq": 6,
-            "net_value_intensity": 0.408466956604914,
-            "side": "BUY",
-            "net_lots": 7271,
-            "side_lots": 7271,
-            "average_price": 55.20781185531564,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -2821,7 +2025,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -2830,7 +2034,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 50.37886096527463,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2860,9 +2064,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "EARLY_DISTRIBUTION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -2886,38 +2090,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 1156925400,
-            "sval": 1065899400,
-            "nval": 91026000,
-            "nvol": 1625800,
-            "bfrq": 365,
-            "sfrq": 263,
-            "net_value_intensity": 0.04095059583643299
+            "bval": 1094654300,
+            "sval": 1029974400,
+            "nval": 64679900,
+            "nvol": 1136100,
+            "bfrq": 318,
+            "sfrq": 252,
+            "net_value_intensity": 0.03044291927337704
           },
-          "today": {
-            "broker_name": "BCA SEKURITAS",
-            "bval": 183361800,
-            "sval": 221621500,
-            "nval": -38259700,
-            "bvol": 3310600,
-            "svol": 4027500,
-            "nvol": -716900,
-            "bfrq": 65,
-            "sfrq": 14,
-            "net_value_intensity": -0.09447229058580935,
-            "side": "SELL",
-            "net_lots": -7169,
-            "side_lots": 7169,
-            "average_price": 53.368252196959126,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -2935,7 +2122,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -2944,7 +2131,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 121.08550655919078,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2974,9 +2161,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "EARLY_DISTRIBUTION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -3000,38 +2187,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 1183747200,
-            "sval": 2020642700,
-            "nval": -836895500,
-            "nvol": -14678600,
-            "bfrq": 652,
-            "sfrq": 862,
-            "net_value_intensity": -0.2611715571816027
+            "bval": 965730200,
+            "sval": 1916531100,
+            "nval": -950800900,
+            "nvol": -16816900,
+            "bfrq": 592,
+            "sfrq": 816,
+            "net_value_intensity": -0.3298801881703092
           },
-          "today": {
-            "broker_name": "BRI DANAREKSA SEKURITAS",
-            "bval": 243505200,
-            "sval": 120880700,
-            "nval": 122624500,
-            "bvol": 4381700,
-            "svol": 2224600,
-            "nvol": 2157100,
-            "bfrq": 125,
-            "sfrq": 57,
-            "net_value_intensity": 0.33652372388723056,
-            "side": "BUY",
-            "net_lots": 21571,
-            "side_lots": 21571,
-            "average_price": 56.846924111075054,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -3049,7 +2219,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -3058,7 +2228,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": -206.82667676665298,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -3095,10 +2265,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KOTA.svg?date=2026-12-23&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
+        "path": "/api/v1/chart/KOTA.svg?date=2026-12-24&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
         "period": {
           "start": "2026-06-09",
-          "end": "2026-12-23"
+          "end": "2026-12-24"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -3288,476 +2458,84 @@
         }
       ],
       "today_broker_summary": {
-        "top_5_net_buyers": [
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "MG",
-            "broker_name": "SEMESTA INDOVEST SEKURITAS",
-            "side": "BUY",
-            "net_value": 1086171200,
-            "net_lots": 195578,
-            "gross_side_lots": 202005,
-            "side_transaction_count": 137,
-            "gross_side_lots_per_transaction": 1474.4890510948906,
-            "net_average_price": 55.53647138226181,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "PD",
-            "broker_name": "INDO PREMIER SEKURITAS",
-            "side": "BUY",
-            "net_value": 594767500,
-            "net_lots": 104430,
-            "gross_side_lots": 155414,
-            "side_transaction_count": 153,
-            "gross_side_lots_per_transaction": 1015.7777777777778,
-            "net_average_price": 56.95370104376137,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "XC",
-            "broker_name": "AJAIB SEKURITAS ASIA",
-            "side": "BUY",
-            "net_value": 560944000,
-            "net_lots": 99946,
-            "gross_side_lots": 226340,
-            "side_transaction_count": 883,
-            "gross_side_lots_per_transaction": 256.33069082672705,
-            "net_average_price": 56.12470734196466,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "CC",
-            "broker_name": "MANDIRI SEKURITAS",
-            "side": "BUY",
-            "net_value": 479104100,
-            "net_lots": 91238,
-            "gross_side_lots": 205837,
-            "side_transaction_count": 411,
-            "gross_side_lots_per_transaction": 500.81995133819953,
-            "net_average_price": 52.51146452136172,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "YP",
-            "broker_name": "MIRAE ASSET SEKURITAS INDONESIA",
-            "side": "BUY",
-            "net_value": 329188400,
-            "net_lots": 58604,
-            "gross_side_lots": 100739,
-            "side_transaction_count": 285,
-            "gross_side_lots_per_transaction": 353.47017543859647,
-            "net_average_price": 56.171660637499144,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
-        "top_5_net_sellers": [
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "HD",
-            "broker_name": "KGI SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -1659455100,
-            "net_lots": -305263,
-            "gross_side_lots": 354801,
-            "side_transaction_count": 572,
-            "gross_side_lots_per_transaction": 620.2814685314685,
-            "net_average_price": 54.36148829042498,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "XL",
-            "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-            "side": "SELL",
-            "net_value": -1317266400,
-            "net_lots": -236870,
-            "gross_side_lots": 882837,
-            "side_transaction_count": 2678,
-            "gross_side_lots_per_transaction": 329.6628080657207,
-            "net_average_price": 55.61136488369148,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "MU",
-            "broker_name": "MINNA PADI INVESTAMA SEKURITAS TBK",
-            "side": "SELL",
-            "net_value": -284357000,
-            "net_lots": -49010,
-            "gross_side_lots": 149010,
-            "side_transaction_count": 185,
-            "gross_side_lots_per_transaction": 805.4594594594595,
-            "net_average_price": 58.020199959192,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "YU",
-            "broker_name": "CGS INTERNATIONAL SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -217670000,
-            "net_lots": -38500,
-            "gross_side_lots": 100100,
-            "side_transaction_count": 6,
-            "gross_side_lots_per_transaction": 16683.333333333332,
-            "net_average_price": 56.53766233766234,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "AK",
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -208221200,
-            "net_lots": -37275,
-            "gross_side_lots": 92775,
-            "side_transaction_count": 170,
-            "gross_side_lots_per_transaction": 545.7352941176471,
-            "net_average_price": 55.860818242790074,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
+        "top_5_net_buyers": [],
+        "top_5_net_sellers": [],
         "tracked_brokers_outside_today_top_5": [
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
-            "broker_code": "GR",
-            "broker_name": "PANIN SEKURITAS TBK.",
-            "side": "BUY",
-            "net_value": 40141600,
-            "net_lots": 7271,
-            "gross_side_lots": 12632,
-            "side_transaction_count": 25,
-            "gross_side_lots_per_transaction": 505.28,
-            "net_average_price": 55.20781185531564,
+            "broker_code": "XL",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "XC",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "GR",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "SQ",
-            "broker_name": "BCA SEKURITAS",
-            "side": "SELL",
-            "net_value": -38259700,
-            "net_lots": -7169,
-            "gross_side_lots": 40275,
-            "side_transaction_count": 14,
-            "gross_side_lots_per_transaction": 2876.785714285714,
-            "net_average_price": 53.368252196959126,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "OD",
-            "broker_name": "BRI DANAREKSA SEKURITAS",
-            "side": "BUY",
-            "net_value": 122624500,
-            "net_lots": 21571,
-            "gross_side_lots": 43817,
-            "side_transaction_count": 125,
-            "gross_side_lots_per_transaction": 350.536,
-            "net_average_price": 56.846924111075054,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           }
         ]
       },
-      "today_sellers": [
-        {
-          "broker_code": "HD",
-          "broker_name": "KGI SEKURITAS INDONESIA",
-          "nval": -1659455100,
-          "nvol": -30526300,
-          "net_lots": -305263,
-          "side_lots": 305263,
-          "average_price": 54.36148829042498,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XL",
-          "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-          "nval": -1317266400,
-          "nvol": -23687000,
-          "net_lots": -236870,
-          "side_lots": 236870,
-          "average_price": 55.61136488369148,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "MU",
-          "broker_name": "MINNA PADI INVESTAMA SEKURITAS TBK",
-          "nval": -284357000,
-          "nvol": -4901000,
-          "net_lots": -49010,
-          "side_lots": 49010,
-          "average_price": 58.020199959192,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "YU",
-          "broker_name": "CGS INTERNATIONAL SEKURITAS INDONESIA",
-          "nval": -217670000,
-          "nvol": -3850000,
-          "net_lots": -38500,
-          "side_lots": 38500,
-          "average_price": 56.53766233766234,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AK",
-          "broker_name": "UBS SEKURITAS INDONESIA",
-          "nval": -208221200,
-          "nvol": -3727500,
-          "net_lots": -37275,
-          "side_lots": 37275,
-          "average_price": 55.860818242790074,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "DH",
-          "broker_name": "SINARMAS SEKURITAS",
-          "nval": -73952100,
-          "nvol": -1331300,
-          "net_lots": -13313,
-          "side_lots": 13313,
-          "average_price": 55.548786900022534,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "RO",
-          "broker_name": "PLUANG MAJU SEKURITAS",
-          "nval": -67458500,
-          "nvol": -1224000,
-          "net_lots": -12240,
-          "side_lots": 12240,
-          "average_price": 55.11315359477124,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XA",
-          "broker_name": "NH KORINDO SEKURITAS INDONESIA",
-          "nval": -44566500,
-          "nvol": -862400,
-          "net_lots": -8624,
-          "side_lots": 8624,
-          "average_price": 51.67729591836735,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "SQ",
-          "broker_name": "BCA SEKURITAS",
-          "nval": -38259700,
-          "nvol": -716900,
-          "net_lots": -7169,
-          "side_lots": 7169,
-          "average_price": 53.368252196959126,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "BQ",
-          "broker_name": "KOREA INVESTMENT AND SEKURITAS INDONESIA",
-          "nval": -30288400,
-          "nvol": -547800,
-          "net_lots": -5478,
-          "side_lots": 5478,
-          "average_price": 55.29098211025922,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "today_buyers": [
-        {
-          "broker_code": "MG",
-          "broker_name": "SEMESTA INDOVEST SEKURITAS",
-          "nval": 1086171200,
-          "nvol": 19557800,
-          "net_lots": 195578,
-          "side_lots": 195578,
-          "average_price": 55.53647138226181,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PD",
-          "broker_name": "INDO PREMIER SEKURITAS",
-          "nval": 594767500,
-          "nvol": 10443000,
-          "net_lots": 104430,
-          "side_lots": 104430,
-          "average_price": 56.95370104376137,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XC",
-          "broker_name": "AJAIB SEKURITAS ASIA",
-          "nval": 560944000,
-          "nvol": 9994600,
-          "net_lots": 99946,
-          "side_lots": 99946,
-          "average_price": 56.12470734196466,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "CC",
-          "broker_name": "MANDIRI SEKURITAS",
-          "nval": 479104100,
-          "nvol": 9123800,
-          "net_lots": 91238,
-          "side_lots": 91238,
-          "average_price": 52.51146452136172,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "YP",
-          "broker_name": "MIRAE ASSET SEKURITAS INDONESIA",
-          "nval": 329188400,
-          "nvol": 5860400,
-          "net_lots": 58604,
-          "side_lots": 58604,
-          "average_price": 56.171660637499144,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AT",
-          "broker_name": "PHINTRACO SEKURITAS",
-          "nval": 209446700,
-          "nvol": 3752200,
-          "net_lots": 37522,
-          "side_lots": 37522,
-          "average_price": 55.8197057726134,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "ZP",
-          "broker_name": "MAYBANK SEKURITAS INDONESIA",
-          "nval": 153417300,
-          "nvol": 2815300,
-          "net_lots": 28153,
-          "side_lots": 28153,
-          "average_price": 54.49412140802046,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "NI",
-          "broker_name": "BNI SEKURITAS",
-          "nval": 134089400,
-          "nvol": 2431500,
-          "net_lots": 24315,
-          "side_lots": 24315,
-          "average_price": 55.14678182192063,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "YB",
-          "broker_name": "YAKIN BERTUMBUH SEKURITAS",
-          "nval": 131595600,
-          "nvol": 2426400,
-          "net_lots": 24264,
-          "side_lots": 24264,
-          "average_price": 54.23491592482691,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "OD",
-          "broker_name": "BRI DANAREKSA SEKURITAS",
-          "nval": 122624500,
-          "nvol": 2157100,
-          "net_lots": 21571,
-          "side_lots": 21571,
-          "average_price": 56.846924111075054,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        }
-      ],
-      "new_nonbaseline_buyers": [
-        {
-          "broker_code": "MG",
-          "broker_name": "SEMESTA INDOVEST SEKURITAS",
-          "nval": 1086171200,
-          "nvol": 19557800,
-          "net_lots": 195578,
-          "side_lots": 195578,
-          "average_price": 55.53647138226181,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PD",
-          "broker_name": "INDO PREMIER SEKURITAS",
-          "nval": 594767500,
-          "nvol": 10443000,
-          "net_lots": 104430,
-          "side_lots": 104430,
-          "average_price": 56.95370104376137,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CC",
-          "broker_name": "MANDIRI SEKURITAS",
-          "nval": 479104100,
-          "nvol": 9123800,
-          "net_lots": 91238,
-          "side_lots": 91238,
-          "average_price": 52.51146452136172,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "YP",
-          "broker_name": "MIRAE ASSET SEKURITAS INDONESIA",
-          "nval": 329188400,
-          "nvol": 5860400,
-          "net_lots": 58604,
-          "side_lots": 58604,
-          "average_price": 56.171660637499144,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AT",
-          "broker_name": "PHINTRACO SEKURITAS",
-          "nval": 209446700,
-          "nvol": 3752200,
-          "net_lots": 37522,
-          "side_lots": 37522,
-          "average_price": 55.8197057726134,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
+      "today_sellers": [],
+      "today_buyers": [],
+      "new_nonbaseline_buyers": [],
       "crossing_candidates": [],
       "upstream": {
         "arjum_structural": {
@@ -3850,19 +2628,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-23",
+          "end": "2026-12-24",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-17",
-          "raw_start_before_tracking_floor": "2026-12-17",
-          "end": "2026-12-23",
+          "start": "2026-12-18",
+          "raw_start_before_tracking_floor": "2026-12-18",
+          "end": "2026-12-24",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-23",
-          "end": "2026-12-23",
+          "start": "2026-12-24",
+          "end": "2026-12-24",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -3890,38 +2668,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 659524000,
-            "sval": 1658949000,
-            "nval": -999425000,
-            "nvol": -409100,
-            "bfrq": 76,
-            "sfrq": 155,
-            "net_value_intensity": -0.431070363985261
+            "bval": 636389000,
+            "sval": 1626960000,
+            "nval": -990571000,
+            "nvol": -404800,
+            "bfrq": 72,
+            "sfrq": 144,
+            "net_value_intensity": -0.43765720620196
           },
-          "today": {
-            "broker_name": "KAY HIAN SEKURITAS",
-            "bval": 407287000,
-            "sval": 1062910000,
-            "nval": -655623000,
-            "bvol": 159200,
-            "svol": 411100,
-            "nvol": -251900,
-            "bfrq": 40,
-            "sfrq": 90,
-            "net_value_intensity": -0.44594227848376783,
-            "side": "SELL",
-            "net_lots": -2519,
-            "side_lots": 2519,
-            "average_price": 2602.7113934100835,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -3939,7 +2700,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -3948,7 +2709,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 2606.471255244359,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -3978,9 +2739,9 @@
             "interpretation": "Repeated two-way trading dominates the period; near flat is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "DISTRIBUTION",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Historical accumulator is net seller in both recent and today horizon."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -4004,38 +2765,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 3096789000,
-            "sval": 3198531000,
-            "nval": -101742000,
-            "nvol": -55100,
-            "bfrq": 242,
-            "sfrq": 254,
-            "net_value_intensity": -0.01616152951716513
+            "bval": 2637194000,
+            "sval": 2824351000,
+            "nval": -187157000,
+            "nvol": -94900,
+            "bfrq": 220,
+            "sfrq": 222,
+            "net_value_intensity": -0.03426814207335104
           },
-          "today": {
-            "broker_name": "HENAN PUTIHRAI SEKURITAS",
-            "bval": 2023063000,
-            "sval": 1711567000,
-            "nval": 311496000,
-            "bvol": 808800,
-            "svol": 677200,
-            "nvol": 131600,
-            "bfrq": 158,
-            "sfrq": 99,
-            "net_value_intensity": 0.08340745937348545,
-            "side": "BUY",
-            "net_lots": 1316,
-            "side_lots": 1316,
-            "average_price": 2366.9908814589667,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -4053,7 +2797,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -4062,7 +2806,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 5136.030663533546,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -4116,38 +2860,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 5948508000,
-            "sval": 9028171000,
-            "nval": -3079663000,
-            "nvol": -1171900,
-            "bfrq": 515,
-            "sfrq": 674,
-            "net_value_intensity": -0.20563056736409988
+            "bval": 5925607000,
+            "sval": 8986453000,
+            "nval": -3060846000,
+            "nvol": -1163000,
+            "bfrq": 501,
+            "sfrq": 660,
+            "net_value_intensity": -0.2052597696092961
           },
-          "today": {
-            "broker_name": "SUCOR SEKURITAS",
-            "bval": 1493238000,
-            "sval": 3672689000,
-            "nval": -2179451000,
-            "bvol": 587800,
-            "svol": 1431700,
-            "nvol": -843900,
-            "bfrq": 191,
-            "sfrq": 330,
-            "net_value_intensity": -0.4218896240694071,
-            "side": "SELL",
-            "net_lots": -8439,
-            "side_lots": 8439,
-            "average_price": 2582.5939092309513,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -4165,7 +2892,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -4174,7 +2901,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": -12532.215992677106,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -4204,9 +2931,9 @@
             "interpretation": "Repeated two-way trading dominates the period; near flat is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "DISTRIBUTION",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Historical accumulator is net seller in both recent and today horizon."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -4230,7 +2957,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -4254,7 +2981,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -4263,7 +2990,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 5521.583840066639,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -4317,38 +3044,21 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 39291912000,
-            "sval": 38119472000,
-            "nval": 1172440000,
-            "nvol": 742700,
-            "bfrq": 2533,
-            "sfrq": 2921,
-            "net_value_intensity": 0.015145576004686856
+            "bval": 38545263000,
+            "sval": 37216354000,
+            "nval": 1328909000,
+            "nvol": 816300,
+            "bfrq": 2488,
+            "sfrq": 2807,
+            "net_value_intensity": 0.017540663103851124
           },
-          "today": {
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "bval": 13454422000,
-            "sval": 21743348000,
-            "nval": -8288926000,
-            "bvol": 5273300,
-            "svol": 8742300,
-            "nvol": -3469000,
-            "bfrq": 714,
-            "sfrq": 1386,
-            "net_value_intensity": -0.23549577146506726,
-            "side": "SELL",
-            "net_lots": -34690,
-            "side_lots": 34690,
-            "average_price": 2389.428077255693,
-            "record_source": "arjum.brokers",
-            "average_price_source": "arjum.broker_levels"
-          },
+          "today": null,
           "pluang_today_average_price": {
             "visible": false,
             "side": null,
@@ -4366,7 +3076,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             }
           },
           "overall_net_average_price": {
@@ -4375,7 +3085,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-23"
+              "end": "2026-12-24"
             },
             "arjum_comparison_value": 8972.110924341212,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -4414,10 +3124,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/PTRO.svg?date=2026-12-23&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
+        "path": "/api/v1/chart/PTRO.svg?date=2026-12-24&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-23"
+          "end": "2026-12-24"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -4603,192 +3313,50 @@
         }
       ],
       "today_broker_summary": {
-        "top_5_net_buyers": [
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "LG",
-            "broker_name": "TRIMEGAH SEKURITAS INDONESIA TBK.",
-            "side": "BUY",
-            "net_value": 23578723000,
-            "net_lots": 93830,
-            "gross_side_lots": 98659,
-            "side_transaction_count": 1355,
-            "gross_side_lots_per_transaction": 72.81107011070111,
-            "net_average_price": 2512.91942875413,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "NI",
-            "broker_name": "BNI SEKURITAS",
-            "side": "BUY",
-            "net_value": 16136949000,
-            "net_lots": 63832,
-            "gross_side_lots": 86442,
-            "side_transaction_count": 1293,
-            "gross_side_lots_per_transaction": 66.8538283062645,
-            "net_average_price": 2528.034371475122,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "SQ",
-            "broker_name": "BCA SEKURITAS",
-            "side": "BUY",
-            "net_value": 7678017000,
-            "net_lots": 28589,
-            "gross_side_lots": 58930,
-            "side_transaction_count": 1058,
-            "gross_side_lots_per_transaction": 55.699432892249526,
-            "net_average_price": 2685.6542726223374,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "TS",
-            "broker_name": "DWIDANA SAKTI SEKURITAS",
-            "side": "BUY",
-            "net_value": 6915755000,
-            "net_lots": 28975,
-            "gross_side_lots": 28975,
-            "side_transaction_count": 360,
-            "gross_side_lots_per_transaction": 80.48611111111111,
-            "net_average_price": 2386.8006902502157,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_BUY",
-            "broker_code": "CP",
-            "broker_name": "KB VALBURY SEKURITAS",
-            "side": "BUY",
-            "net_value": 1954375000,
-            "net_lots": 7162,
-            "gross_side_lots": 45051,
-            "side_transaction_count": 1122,
-            "gross_side_lots_per_transaction": 40.1524064171123,
-            "net_average_price": 2728.8117844177605,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
-        "top_5_net_sellers": [
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "XL",
-            "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-            "side": "SELL",
-            "net_value": -13139507000,
-            "net_lots": -51059,
-            "gross_side_lots": 258005,
-            "side_transaction_count": 8894,
-            "gross_side_lots_per_transaction": 29.00888239262424,
-            "net_average_price": 2573.396854619166,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "CC",
-            "broker_name": "MANDIRI SEKURITAS",
-            "side": "SELL",
-            "net_value": -11793173000,
-            "net_lots": -46948,
-            "gross_side_lots": 204967,
-            "side_transaction_count": 4209,
-            "gross_side_lots_per_transaction": 48.69731527678783,
-            "net_average_price": 2511.9649399335435,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "AK",
-            "broker_name": "UBS SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -8288926000,
-            "net_lots": -34690,
-            "gross_side_lots": 87423,
-            "side_transaction_count": 1386,
-            "gross_side_lots_per_transaction": 63.07575757575758,
-            "net_average_price": 2389.428077255693,
-            "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "YP",
-            "broker_name": "MIRAE ASSET SEKURITAS INDONESIA",
-            "side": "SELL",
-            "net_value": -6411260000,
-            "net_lots": -24433,
-            "gross_side_lots": 88330,
-            "side_transaction_count": 2341,
-            "gross_side_lots_per_transaction": 37.73173857325929,
-            "net_average_price": 2624.0166987271314,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          },
-          {
-            "group": "TOP_5_NET_SELL",
-            "broker_code": "GR",
-            "broker_name": "PANIN SEKURITAS TBK.",
-            "side": "SELL",
-            "net_value": -2299084000,
-            "net_lots": -8683,
-            "gross_side_lots": 14497,
-            "side_transaction_count": 288,
-            "gross_side_lots_per_transaction": 50.33680555555556,
-            "net_average_price": 2647.799147759991,
-            "is_tracked_broker": false,
-            "record_source": "arjum.brokers"
-          }
-        ],
+        "top_5_net_buyers": [],
+        "top_5_net_sellers": [],
         "tracked_brokers_outside_today_top_5": [
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "AI",
-            "broker_name": "KAY HIAN SEKURITAS",
-            "side": "SELL",
-            "net_value": -655623000,
-            "net_lots": -2519,
-            "gross_side_lots": 4111,
-            "side_transaction_count": 90,
-            "gross_side_lots_per_transaction": 45.67777777777778,
-            "net_average_price": 2602.7113934100835,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "HP",
-            "broker_name": "HENAN PUTIHRAI SEKURITAS",
-            "side": "BUY",
-            "net_value": 311496000,
-            "net_lots": 1316,
-            "gross_side_lots": 8088,
-            "side_transaction_count": 158,
-            "gross_side_lots_per_transaction": 51.18987341772152,
-            "net_average_price": 2366.9908814589667,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
             "broker_code": "AZ",
-            "broker_name": "SUCOR SEKURITAS",
-            "side": "SELL",
-            "net_value": -2179451000,
-            "net_lots": -8439,
-            "gross_side_lots": 14317,
-            "side_transaction_count": 330,
-            "gross_side_lots_per_transaction": 43.38484848484848,
-            "net_average_price": 2582.5939092309513,
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
             "is_tracked_broker": true,
-            "record_source": "arjum.brokers"
+            "record_source": null
           },
           {
             "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
@@ -4803,290 +3371,26 @@
             "net_average_price": null,
             "is_tracked_broker": true,
             "record_source": null
+          },
+          {
+            "group": "TRACKED_OUTSIDE_TODAY_TOP_5",
+            "broker_code": "AK",
+            "broker_name": null,
+            "side": null,
+            "net_value": null,
+            "net_lots": null,
+            "gross_side_lots": null,
+            "side_transaction_count": null,
+            "gross_side_lots_per_transaction": null,
+            "net_average_price": null,
+            "is_tracked_broker": true,
+            "record_source": null
           }
         ]
       },
-      "today_sellers": [
-        {
-          "broker_code": "XL",
-          "broker_name": "STOCKBIT SEKURITAS DIGITAL",
-          "nval": -13139507000,
-          "nvol": -5105900,
-          "net_lots": -51059,
-          "side_lots": 51059,
-          "average_price": 2573.396854619166,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CC",
-          "broker_name": "MANDIRI SEKURITAS",
-          "nval": -11793173000,
-          "nvol": -4694800,
-          "net_lots": -46948,
-          "side_lots": 46948,
-          "average_price": 2511.9649399335435,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AK",
-          "broker_name": "UBS SEKURITAS INDONESIA",
-          "nval": -8288926000,
-          "nvol": -3469000,
-          "net_lots": -34690,
-          "side_lots": 34690,
-          "average_price": 2389.428077255693,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "YP",
-          "broker_name": "MIRAE ASSET SEKURITAS INDONESIA",
-          "nval": -6411260000,
-          "nvol": -2443300,
-          "net_lots": -24433,
-          "side_lots": 24433,
-          "average_price": 2624.0166987271314,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "GR",
-          "broker_name": "PANIN SEKURITAS TBK.",
-          "nval": -2299084000,
-          "nvol": -868300,
-          "net_lots": -8683,
-          "side_lots": 8683,
-          "average_price": 2647.799147759991,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "PD",
-          "broker_name": "INDO PREMIER SEKURITAS",
-          "nval": -2244418000,
-          "nvol": -873100,
-          "net_lots": -8731,
-          "side_lots": 8731,
-          "average_price": 2570.6310846409347,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "AZ",
-          "broker_name": "SUCOR SEKURITAS",
-          "nval": -2179451000,
-          "nvol": -843900,
-          "net_lots": -8439,
-          "side_lots": 8439,
-          "average_price": 2582.5939092309513,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        },
-        {
-          "broker_code": "OD",
-          "broker_name": "BRI DANAREKSA SEKURITAS",
-          "nval": -1765726000,
-          "nvol": -701100,
-          "net_lots": -7011,
-          "side_lots": 7011,
-          "average_price": 2518.508058764798,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "BK",
-          "broker_name": "J.P. MORGAN SEKURITAS INDONESIA",
-          "nval": -1579679000,
-          "nvol": -593900,
-          "net_lots": -5939,
-          "side_lots": 5939,
-          "average_price": 2659.8400404108434,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "XA",
-          "broker_name": "NH KORINDO SEKURITAS INDONESIA",
-          "nval": -1307862000,
-          "nvol": -514700,
-          "net_lots": -5147,
-          "side_lots": 5147,
-          "average_price": 2541.018068777929,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
-      "today_buyers": [
-        {
-          "broker_code": "LG",
-          "broker_name": "TRIMEGAH SEKURITAS INDONESIA TBK.",
-          "nval": 23578723000,
-          "nvol": 9383000,
-          "net_lots": 93830,
-          "side_lots": 93830,
-          "average_price": 2512.91942875413,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "NI",
-          "broker_name": "BNI SEKURITAS",
-          "nval": 16136949000,
-          "nvol": 6383200,
-          "net_lots": 63832,
-          "side_lots": 63832,
-          "average_price": 2528.034371475122,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "SQ",
-          "broker_name": "BCA SEKURITAS",
-          "nval": 7678017000,
-          "nvol": 2858900,
-          "net_lots": 28589,
-          "side_lots": 28589,
-          "average_price": 2685.6542726223374,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "TS",
-          "broker_name": "DWIDANA SAKTI SEKURITAS",
-          "nval": 6915755000,
-          "nvol": 2897500,
-          "net_lots": 28975,
-          "side_lots": 28975,
-          "average_price": 2386.8006902502157,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CP",
-          "broker_name": "KB VALBURY SEKURITAS",
-          "nval": 1954375000,
-          "nvol": 716200,
-          "net_lots": 7162,
-          "side_lots": 7162,
-          "average_price": 2728.8117844177605,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "YJ",
-          "broker_name": "LOTUS ANDALAN SEKURITAS",
-          "nval": 913119000,
-          "nvol": 348800,
-          "net_lots": 3488,
-          "side_lots": 3488,
-          "average_price": 2617.8870412844035,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "KK",
-          "broker_name": "PHILLIP SEKURITAS INDONESIA",
-          "nval": 440753000,
-          "nvol": 181300,
-          "net_lots": 1813,
-          "side_lots": 1813,
-          "average_price": 2431.0700496414784,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "ZP",
-          "broker_name": "MAYBANK SEKURITAS INDONESIA",
-          "nval": 369631000,
-          "nvol": 171200,
-          "net_lots": 1712,
-          "side_lots": 1712,
-          "average_price": 2159.0595794392525,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "HD",
-          "broker_name": "KGI SEKURITAS INDONESIA",
-          "nval": 368575000,
-          "nvol": 159700,
-          "net_lots": 1597,
-          "side_lots": 1597,
-          "average_price": 2307.9211020663743,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "HP",
-          "broker_name": "HENAN PUTIHRAI SEKURITAS",
-          "nval": 311496000,
-          "nvol": 131600,
-          "net_lots": 1316,
-          "side_lots": 1316,
-          "average_price": 2366.9908814589667,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": true
-        }
-      ],
-      "new_nonbaseline_buyers": [
-        {
-          "broker_code": "LG",
-          "broker_name": "TRIMEGAH SEKURITAS INDONESIA TBK.",
-          "nval": 23578723000,
-          "nvol": 9383000,
-          "net_lots": 93830,
-          "side_lots": 93830,
-          "average_price": 2512.91942875413,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "NI",
-          "broker_name": "BNI SEKURITAS",
-          "nval": 16136949000,
-          "nvol": 6383200,
-          "net_lots": 63832,
-          "side_lots": 63832,
-          "average_price": 2528.034371475122,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "SQ",
-          "broker_name": "BCA SEKURITAS",
-          "nval": 7678017000,
-          "nvol": 2858900,
-          "net_lots": 28589,
-          "side_lots": 28589,
-          "average_price": 2685.6542726223374,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "TS",
-          "broker_name": "DWIDANA SAKTI SEKURITAS",
-          "nval": 6915755000,
-          "nvol": 2897500,
-          "net_lots": 28975,
-          "side_lots": 28975,
-          "average_price": 2386.8006902502157,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        },
-        {
-          "broker_code": "CP",
-          "broker_name": "KB VALBURY SEKURITAS",
-          "nval": 1954375000,
-          "nvol": 716200,
-          "net_lots": 7162,
-          "side_lots": 7162,
-          "average_price": 2728.8117844177605,
-          "record_source": "arjum.brokers",
-          "is_baseline_top5": false
-        }
-      ],
+      "today_sellers": [],
+      "today_buyers": [],
+      "new_nonbaseline_buyers": [],
       "crossing_candidates": [],
       "upstream": {
         "arjum_structural": {
