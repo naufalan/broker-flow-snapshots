@@ -1,7 +1,7 @@
 {
   "schema_version": "broker-monitor.report.v3",
-  "generated_at": "2026-12-24T15:14:07.615Z",
-  "market_date": "2026-12-24",
+  "generated_at": "2026-12-25T15:13:50.764Z",
+  "market_date": "2026-12-25",
   "source_strategy": "hybrid_arjum_primary_pluang_enrichment",
   "refresh": true,
   "batching": {
@@ -42,19 +42,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-20",
-          "end": "2026-12-24",
+          "end": "2026-12-25",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-18",
-          "raw_start_before_tracking_floor": "2026-12-18",
-          "end": "2026-12-24",
+          "start": "2026-12-21",
+          "raw_start_before_tracking_floor": "2026-12-21",
+          "end": "2026-12-25",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-24",
-          "end": "2026-12-24",
+          "start": "2026-12-25",
+          "end": "2026-12-25",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -82,19 +82,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 23188000,
+            "bval": 4796500,
             "sval": 234240000,
-            "nval": -211052000,
-            "nvol": -230600,
-            "bfrq": 20,
+            "nval": -229443500,
+            "nvol": -250700,
+            "bfrq": 1,
             "sfrq": 65,
-            "net_value_intensity": -0.8198486567117796
+            "net_value_intensity": -0.9598680536236098
           },
           "today": null,
           "pluang_today_average_price": {
@@ -114,7 +114,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -123,7 +123,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 1562.373572689849,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -177,19 +177,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 17199000,
-            "sval": 7226500,
-            "nval": 9972500,
-            "nvol": 11000,
-            "bfrq": 10,
-            "sfrq": 4,
-            "net_value_intensity": 0.4082823278950277
+            "bval": 17015000,
+            "sval": 2093000,
+            "nval": 14922000,
+            "nvol": 16300,
+            "bfrq": 8,
+            "sfrq": 2,
+            "net_value_intensity": 0.7809294536319866
           },
           "today": null,
           "pluang_today_average_price": {
@@ -209,7 +209,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -218,7 +218,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 595.7538014587711,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -275,19 +275,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 20865000,
+            "bval": 0,
             "sval": 12676000,
-            "nval": 8189000,
-            "nvol": 8700,
-            "bfrq": 7,
+            "nval": -12676000,
+            "nvol": -13900,
+            "bfrq": 0,
             "sfrq": 13,
-            "net_value_intensity": 0.2441489520288602
+            "net_value_intensity": -1
           },
           "today": null,
           "pluang_today_average_price": {
@@ -307,7 +307,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -316,7 +316,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 15334.545454545454,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -348,9 +348,9 @@
             "interpretation": "Repeated two-way trading dominates the period; near flat is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "ACCUMULATION_OR_HOLD",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -374,17 +374,17 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 258272000,
+            "bval": 244547000,
             "sval": 0,
-            "nval": 258272000,
-            "nvol": 282600,
-            "bfrq": 126,
+            "nval": 244547000,
+            "nvol": 267600,
+            "bfrq": 108,
             "sfrq": 0,
             "net_value_intensity": 1
           },
@@ -406,7 +406,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -415,7 +415,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 865.9629030932355,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -469,7 +469,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -493,7 +493,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -502,7 +502,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 1372.4628975265018,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -539,10 +539,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/JECX.svg?date=2026-12-24&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
+        "path": "/api/v1/chart/JECX.svg?date=2026-12-25&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
         "period": {
           "start": "2026-07-20",
-          "end": "2026-12-24"
+          "end": "2026-12-25"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -893,19 +893,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-24",
+          "end": "2026-12-25",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-18",
-          "raw_start_before_tracking_floor": "2026-12-18",
-          "end": "2026-12-24",
+          "start": "2026-12-21",
+          "raw_start_before_tracking_floor": "2026-12-21",
+          "end": "2026-12-25",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-24",
-          "end": "2026-12-24",
+          "start": "2026-12-25",
+          "end": "2026-12-25",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -933,19 +933,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 437903000,
-            "sval": 529135200,
-            "nval": -91232200,
-            "nvol": -207700,
-            "bfrq": 190,
-            "sfrq": 274,
-            "net_value_intensity": -0.094341878118155
+            "bval": 138781800,
+            "sval": 387341400,
+            "nval": -248559600,
+            "nvol": -525400,
+            "bfrq": 55,
+            "sfrq": 219,
+            "net_value_intensity": -0.47243611382277
           },
           "today": null,
           "pluang_today_average_price": {
@@ -965,7 +965,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -974,7 +974,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 4707.691896488884,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1034,19 +1034,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 266339000,
-            "sval": 287162800,
-            "nval": -20823800,
-            "nvol": -44800,
-            "bfrq": 114,
-            "sfrq": 133,
-            "net_value_intensity": -0.03762191920604414
+            "bval": 217700400,
+            "sval": 256317800,
+            "nval": -38617400,
+            "nvol": -81100,
+            "bfrq": 83,
+            "sfrq": 114,
+            "net_value_intensity": -0.08146817991376702
           },
           "today": null,
           "pluang_today_average_price": {
@@ -1066,7 +1066,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1075,7 +1075,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 380.48832466605484,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1131,19 +1131,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 150137400,
-            "sval": 30132600,
-            "nval": 120004800,
-            "nvol": 249500,
-            "bfrq": 52,
-            "sfrq": 21,
-            "net_value_intensity": 0.6656947911466135
+            "bval": 130048400,
+            "sval": 23294600,
+            "nval": 106753800,
+            "nvol": 222500,
+            "bfrq": 40,
+            "sfrq": 9,
+            "net_value_intensity": 0.6961765453917036
           },
           "today": null,
           "pluang_today_average_price": {
@@ -1163,7 +1163,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1172,7 +1172,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 2347.704303339088,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1226,19 +1226,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 385092400,
-            "sval": 499125400,
-            "nval": -114033000,
-            "nvol": -226600,
-            "bfrq": 182,
-            "sfrq": 181,
-            "net_value_intensity": -0.12896483196787037
+            "bval": 262156800,
+            "sval": 174815600,
+            "nval": 87341200,
+            "nvol": 183000,
+            "bfrq": 145,
+            "sfrq": 81,
+            "net_value_intensity": 0.19987807010236802
           },
           "today": null,
           "pluang_today_average_price": {
@@ -1258,7 +1258,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1267,7 +1267,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 1586.2021276595744,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1323,20 +1323,12 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
-          "recent_5_business_day_approx": {
-            "bval": 0,
-            "sval": 1458000,
-            "nval": -1458000,
-            "nvol": -3000,
-            "bfrq": 0,
-            "sfrq": 1,
-            "net_value_intensity": -1
-          },
+          "recent_5_business_day_approx": null,
           "today": null,
           "pluang_today_average_price": {
             "visible": false,
@@ -1355,7 +1347,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1364,7 +1356,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 657.4366294662168,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1392,17 +1384,17 @@
             "interpretation": "Two-way trading is material. Interpret the net buy residual cautiously."
           },
           "classification": {
-            "status": "EARLY_DISTRIBUTION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KETR.svg?date=2026-12-24&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
+        "path": "/api/v1/chart/KETR.svg?date=2026-12-25&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-24"
+          "end": "2026-12-25"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -1761,19 +1753,19 @@
       "horizons": {
         "structural": {
           "start": "2026-06-09",
-          "end": "2026-12-24",
+          "end": "2026-12-25",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-18",
-          "raw_start_before_tracking_floor": "2026-12-18",
-          "end": "2026-12-24",
+          "start": "2026-12-21",
+          "raw_start_before_tracking_floor": "2026-12-21",
+          "end": "2026-12-25",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-24",
-          "end": "2026-12-24",
+          "start": "2026-12-25",
+          "end": "2026-12-25",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -1801,19 +1793,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 27480204300,
-            "sval": 26805622100,
-            "nval": 674582200,
-            "nvol": 9020900,
-            "bfrq": 18193,
-            "sfrq": 15778,
-            "net_value_intensity": 0.012426488546557339
+            "bval": 22172915700,
+            "sval": 22760966400,
+            "nval": -588050700,
+            "nvol": -13516000,
+            "bfrq": 14516,
+            "sfrq": 13369,
+            "net_value_intensity": -0.01308702192014698
           },
           "today": null,
           "pluang_today_average_price": {
@@ -1833,7 +1825,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1842,7 +1834,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 104.33184257796538,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1872,9 +1864,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "ACCUMULATION_OR_HOLD",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -1898,19 +1890,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 7337302600,
-            "sval": 6360946000,
-            "nval": 976356600,
-            "nvol": 16877700,
-            "bfrq": 4380,
-            "sfrq": 3534,
-            "net_value_intensity": 0.07127601699388052
+            "bval": 5706219300,
+            "sval": 5086215100,
+            "nval": 620004200,
+            "nvol": 10510400,
+            "bfrq": 3475,
+            "sfrq": 2847,
+            "net_value_intensity": 0.05744803971196712
           },
           "today": null,
           "pluang_today_average_price": {
@@ -1930,7 +1922,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -1939,7 +1931,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 138.99684298283879,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1993,19 +1985,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 626712700,
-            "sval": 543397500,
-            "nval": 83315200,
-            "nvol": 1720000,
-            "bfrq": 99,
-            "sfrq": 93,
-            "net_value_intensity": 0.07120286619157751
+            "bval": 396201500,
+            "sval": 455397500,
+            "nval": -59196000,
+            "nvol": -930200,
+            "bfrq": 75,
+            "sfrq": 53,
+            "net_value_intensity": -0.06951158937481139
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2025,7 +2017,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2034,7 +2026,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 50.37886096527463,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2064,9 +2056,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "ACCUMULATION_OR_HOLD",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -2090,19 +2082,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 1094654300,
-            "sval": 1029974400,
-            "nval": 64679900,
-            "nvol": 1136100,
-            "bfrq": 318,
-            "sfrq": 252,
-            "net_value_intensity": 0.03044291927337704
+            "bval": 782500800,
+            "sval": 927010500,
+            "nval": -144509700,
+            "nvol": -2580000,
+            "bfrq": 237,
+            "sfrq": 184,
+            "net_value_intensity": -0.08453275506280655
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2122,7 +2114,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2131,7 +2123,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 121.08550655919078,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2161,9 +2153,9 @@
             "interpretation": "Repeated two-way trading dominates the period; net buy residual is a residual position, not sufficient evidence of persistent accumulation."
           },
           "classification": {
-            "status": "ACCUMULATION_OR_HOLD",
+            "status": "EARLY_DISTRIBUTION",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
+            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
           }
         },
         {
@@ -2187,19 +2179,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 965730200,
-            "sval": 1916531100,
-            "nval": -950800900,
-            "nvol": -16816900,
-            "bfrq": 592,
-            "sfrq": 816,
-            "net_value_intensity": -0.3298801881703092
+            "bval": 835115600,
+            "sval": 1353328600,
+            "nval": -518213000,
+            "nvol": -8900200,
+            "bfrq": 511,
+            "sfrq": 585,
+            "net_value_intensity": -0.2367951625177375
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2219,7 +2211,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2228,7 +2220,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": -206.82667676665298,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2265,10 +2257,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KOTA.svg?date=2026-12-24&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
+        "path": "/api/v1/chart/KOTA.svg?date=2026-12-25&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
         "period": {
           "start": "2026-06-09",
-          "end": "2026-12-24"
+          "end": "2026-12-25"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -2628,19 +2620,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-24",
+          "end": "2026-12-25",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-18",
-          "raw_start_before_tracking_floor": "2026-12-18",
-          "end": "2026-12-24",
+          "start": "2026-12-21",
+          "raw_start_before_tracking_floor": "2026-12-21",
+          "end": "2026-12-25",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-24",
-          "end": "2026-12-24",
+          "start": "2026-12-25",
+          "end": "2026-12-25",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -2668,19 +2660,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 636389000,
-            "sval": 1626960000,
-            "nval": -990571000,
-            "nvol": -404800,
-            "bfrq": 72,
-            "sfrq": 144,
-            "net_value_intensity": -0.43765720620196
+            "bval": 612749000,
+            "sval": 1513983000,
+            "nval": -901234000,
+            "nvol": -363300,
+            "bfrq": 68,
+            "sfrq": 129,
+            "net_value_intensity": -0.42376472446927965
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2700,7 +2692,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2709,7 +2701,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 2606.471255244359,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2765,19 +2757,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 2637194000,
-            "sval": 2824351000,
-            "nval": -187157000,
-            "nvol": -94900,
-            "bfrq": 220,
-            "sfrq": 222,
-            "net_value_intensity": -0.03426814207335104
+            "bval": 2597309000,
+            "sval": 2417433000,
+            "nval": 179876000,
+            "nvol": 75600,
+            "bfrq": 213,
+            "sfrq": 161,
+            "net_value_intensity": 0.03586944253562795
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2797,7 +2789,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2806,7 +2798,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 5136.030663533546,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2834,9 +2826,9 @@
             "interpretation": "Flow is comparatively directional with ending position net buy residual."
           },
           "classification": {
-            "status": "EARLY_DISTRIBUTION",
+            "status": "ACCUMULATION_OR_HOLD",
             "confidence": "medium",
-            "reason": "Structural accumulation remains positive, but recent or today flow has turned negative."
+            "reason": "Structural accumulation remains positive and no negative short-horizon signal is visible."
           }
         },
         {
@@ -2860,19 +2852,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 5925607000,
-            "sval": 8986453000,
-            "nval": -3060846000,
-            "nvol": -1163000,
-            "bfrq": 501,
-            "sfrq": 660,
-            "net_value_intensity": -0.2052597696092961
+            "bval": 5164835000,
+            "sval": 8693530000,
+            "nval": -3528695000,
+            "nvol": -1382500,
+            "bfrq": 420,
+            "sfrq": 621,
+            "net_value_intensity": -0.2546256358524256
           },
           "today": null,
           "pluang_today_average_price": {
@@ -2892,7 +2884,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2901,7 +2893,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": -12532.215992677106,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2957,7 +2949,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2981,7 +2973,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -2990,7 +2982,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 5521.583840066639,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -3044,19 +3036,19 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
           },
           "recent_5_business_day_approx": {
-            "bval": 38545263000,
-            "sval": 37216354000,
-            "nval": 1328909000,
-            "nvol": 816300,
-            "bfrq": 2488,
-            "sfrq": 2807,
-            "net_value_intensity": 0.017540663103851124
+            "bval": 35323925000,
+            "sval": 34918322000,
+            "nval": 405603000,
+            "nvol": 387700,
+            "bfrq": 2222,
+            "sfrq": 2452,
+            "net_value_intensity": 0.005774345459079633
           },
           "today": null,
           "pluang_today_average_price": {
@@ -3076,7 +3068,7 @@
             "note": "Pluang enrichment unavailable.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             }
           },
           "overall_net_average_price": {
@@ -3085,7 +3077,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-24"
+              "end": "2026-12-25"
             },
             "arjum_comparison_value": 8972.110924341212,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -3124,10 +3116,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/PTRO.svg?date=2026-12-24&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
+        "path": "/api/v1/chart/PTRO.svg?date=2026-12-25&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-24"
+          "end": "2026-12-25"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
