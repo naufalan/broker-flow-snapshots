@@ -1,7 +1,7 @@
 {
   "schema_version": "broker-monitor.report.v3",
-  "generated_at": "2026-12-31T15:14:07.789Z",
-  "market_date": "2026-12-31",
+  "generated_at": "2027-01-01T15:14:11.146Z",
+  "market_date": "2027-01-01",
   "source_strategy": "hybrid_arjum_primary_pluang_enrichment",
   "refresh": true,
   "batching": {
@@ -42,19 +42,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-20",
-          "end": "2026-12-31",
+          "end": "2027-01-01",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-25",
-          "raw_start_before_tracking_floor": "2026-12-25",
-          "end": "2026-12-31",
+          "start": "2026-12-28",
+          "raw_start_before_tracking_floor": "2026-12-28",
+          "end": "2027-01-01",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-31",
-          "end": "2026-12-31",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -82,7 +82,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -103,31 +103,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 1869229,
+            "value": 291982466500,
+            "averagePrice": 1562,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 1562.0475955594525,
-            "source": "arjum.broker_levels",
+            "value": 1562,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 1562.0475955594525,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "LG",
@@ -177,7 +177,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -198,7 +198,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -206,10 +206,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -218,7 +218,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 596.0095114569823,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -275,7 +275,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -296,31 +296,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 15,
+            "value": 286905000,
+            "averagePrice": 191270,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
             "value": 191270,
-            "source": "arjum.broker_levels",
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 191270,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "BK",
@@ -374,7 +374,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -395,31 +395,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 73395,
+            "value": 6357584500,
+            "averagePrice": 866,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 866.2149328973363,
-            "source": "arjum.broker_levels",
+            "value": 866,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 866.2149328973363,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "ZP",
@@ -469,7 +469,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -490,7 +490,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -498,10 +498,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -510,7 +510,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-20",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 1367.5314685314686,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -547,10 +547,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/JECX.svg?date=2026-12-31&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
+        "path": "/api/v1/chart/JECX.svg?date=2027-01-01&start=2026-07-20&brokers=LG%2CAK%2CBK%2CZP%2CMG%2CXL%2CCC&featured=LG%2CAK%2CBK%2CZP%2CMG",
         "period": {
           "start": "2026-07-20",
-          "end": "2026-12-31"
+          "end": "2027-01-01"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -846,24 +846,24 @@
           "candle_count": 114
         },
         "pluang_structural": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         },
         "pluang_today": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         }
       },
       "limitations": [
@@ -901,19 +901,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-31",
+          "end": "2027-01-01",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-25",
-          "raw_start_before_tracking_floor": "2026-12-25",
-          "end": "2026-12-31",
+          "start": "2026-12-28",
+          "raw_start_before_tracking_floor": "2026-12-28",
+          "end": "2027-01-01",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-31",
-          "end": "2026-12-31",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -941,7 +941,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -962,31 +962,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "SELL",
+            "lots": -14095,
+            "value": 3593574000,
+            "averagePrice": -2550,
+            "note": "Visible in Pluang top seller list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 2549.538134090103,
-            "source": "arjum.broker_levels",
+            "value": -2550,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 2549.538134090103,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "AK",
@@ -1042,7 +1042,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1063,7 +1063,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -1071,10 +1071,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -1083,7 +1083,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 446.3625398220367,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1139,7 +1139,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1160,31 +1160,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 47230,
+            "value": 11138303700,
+            "averagePrice": 2358,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 2358.311179335168,
-            "source": "arjum.broker_levels",
+            "value": 2358,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 2358.311179335168,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "CP",
@@ -1234,7 +1234,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1255,7 +1255,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -1263,10 +1263,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -1275,7 +1275,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 6244.5026275115915,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -1331,7 +1331,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1344,31 +1344,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 80913,
+            "value": 5319517000,
+            "averagePrice": 657,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 657.4366294662168,
-            "source": "arjum.broker_levels",
+            "value": 657,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 657.4366294662168,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "YU",
@@ -1399,10 +1399,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KETR.svg?date=2026-12-31&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
+        "path": "/api/v1/chart/KETR.svg?date=2027-01-01&start=2026-07-01&brokers=AK%2CBK%2CCP%2CPD%2CYU%2CXL%2CCC&featured=AK%2CBK%2CCP%2CPD%2CYU",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-31"
+          "end": "2027-01-01"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -1706,24 +1706,24 @@
           "candle_count": 127
         },
         "pluang_structural": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         },
         "pluang_today": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         }
       },
       "limitations": [
@@ -1761,19 +1761,19 @@
       "horizons": {
         "structural": {
           "start": "2026-06-09",
-          "end": "2026-12-31",
+          "end": "2027-01-01",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-25",
-          "raw_start_before_tracking_floor": "2026-12-25",
-          "end": "2026-12-31",
+          "start": "2026-12-28",
+          "raw_start_before_tracking_floor": "2026-12-28",
+          "end": "2027-01-01",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-31",
-          "end": "2026-12-31",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -1801,7 +1801,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1822,31 +1822,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 9595901,
+            "value": 100696612300,
+            "averagePrice": 104,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 104.93711043913437,
-            "source": "arjum.broker_levels",
+            "value": 104,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 104.93711043913437,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "XL",
@@ -1898,7 +1898,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -1919,31 +1919,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 2326373,
+            "value": 31193412100,
+            "averagePrice": 134,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 134.08603048608285,
-            "source": "arjum.broker_levels",
+            "value": 134,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 134.08603048608285,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "XC",
@@ -1993,7 +1993,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2014,7 +2014,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -2022,10 +2022,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -2034,7 +2034,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 50.31363801406782,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2090,7 +2090,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2111,31 +2111,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 361398,
+            "value": 5146710800,
+            "averagePrice": 142,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 142.4111588885384,
-            "source": "arjum.broker_levels",
+            "value": 142,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 142.4111588885384,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "SQ",
@@ -2187,7 +2187,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2208,31 +2208,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": -202220,
+            "value": 3806583800,
+            "averagePrice": -189,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": -188.23972900801107,
-            "source": "arjum.broker_levels",
+            "value": -189,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-06-09",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": -188.23972900801107,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "OD",
@@ -2265,10 +2265,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/KOTA.svg?date=2026-12-31&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
+        "path": "/api/v1/chart/KOTA.svg?date=2027-01-01&start=2026-06-09&brokers=XL%2CXC%2CGR%2CSQ%2COD%2CCC%2CAK&featured=XL%2CXC%2CGR%2CSQ%2COD",
         "period": {
           "start": "2026-06-09",
-          "end": "2026-12-31"
+          "end": "2027-01-01"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -2573,24 +2573,24 @@
           "candle_count": 142
         },
         "pluang_structural": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         },
         "pluang_today": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         }
       },
       "limitations": [
@@ -2628,19 +2628,19 @@
       "horizons": {
         "structural": {
           "start": "2026-07-01",
-          "end": "2026-12-31",
+          "end": "2027-01-01",
           "source": "arjum"
         },
         "recent_5_business_day_approx": {
-          "start": "2026-12-25",
-          "raw_start_before_tracking_floor": "2026-12-25",
-          "end": "2026-12-31",
+          "start": "2026-12-28",
+          "raw_start_before_tracking_floor": "2026-12-28",
+          "end": "2027-01-01",
           "source": "arjum",
           "limitation": "Weekend-adjusted only. IDX holidays are not yet handled in v0.2. Recent start is floored at tracking_start."
         },
         "today": {
-          "start": "2026-12-31",
-          "end": "2026-12-31",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
           "source": "arjum + pluang",
           "status": "BROKER_RELEASE_WINDOW_PASSED",
           "ready": true
@@ -2668,7 +2668,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2689,7 +2689,7 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
             "visible": false,
@@ -2697,10 +2697,10 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
@@ -2709,7 +2709,7 @@
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 2582.381823297693,
             "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
@@ -2765,7 +2765,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2786,31 +2786,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 901885,
+            "value": 410923212000,
+            "averagePrice": 4556,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 4556.270610998076,
-            "source": "arjum.broker_levels",
+            "value": 4556,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 4556.270610998076,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "HP",
@@ -2860,7 +2860,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2881,31 +2881,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": -17671,
+            "value": 41634597500,
+            "averagePrice": -23561,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": -23560.97419500877,
-            "source": "arjum.broker_levels",
+            "value": -23561,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": -23560.97419500877,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "AZ",
@@ -2957,7 +2957,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -2970,31 +2970,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "BUY",
+            "lots": 60025,
+            "value": 33143307000,
+            "averagePrice": 5521,
+            "note": "Visible in Pluang top buyer list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 5521.583840066639,
-            "source": "arjum.broker_levels",
+            "value": 5521,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 5521.583840066639,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "BB",
@@ -3044,7 +3044,7 @@
             "average_price_kind": "period_net_implied_average",
             "average_price_period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "record_source": "arjum.brokers",
             "average_price_source": "arjum.broker_levels"
@@ -3065,31 +3065,31 @@
             "lots": null,
             "value": null,
             "averagePrice": null,
-            "note": "Pluang enrichment unavailable."
+            "note": "Not visible in Pluang capped top-10 buyer/seller result. This does not mean zero activity."
           },
           "pluang_structural_broker_summary": {
-            "visible": false,
-            "side": null,
-            "lots": null,
-            "value": null,
-            "averagePrice": null,
-            "note": "Pluang enrichment unavailable.",
+            "visible": true,
+            "side": "SELL",
+            "lots": 67552,
+            "value": 55328120500,
+            "averagePrice": 8190,
+            "note": "Visible in Pluang top seller list.",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             }
           },
           "overall_net_average_price": {
-            "value": 8190.448913429655,
-            "source": "arjum.broker_levels",
+            "value": 8190,
+            "source": "pluang.net_broker_summary",
             "kind": "period_net_implied_average",
             "period": {
               "start": "2026-07-01",
-              "end": "2026-12-31"
+              "end": "2027-01-01"
             },
             "arjum_comparison_value": 8190.448913429655,
-            "cross_source_status": "ARJUM_FALLBACK_PLUANG_NOT_VISIBLE",
-            "note": "Pluang did not expose this broker in its capped net top-broker list. Arjum is used as fallback; absence from Pluang can result from offsetting buys and sells and does not mean inactivity."
+            "cross_source_status": "BOTH_AVAILABLE",
+            "note": "Preferred Pluang net-summary average for the full tracking period. This is a net-flow implied average, not a broker inventory cost basis."
           },
           "activity": {
             "broker_code": "AK",
@@ -3124,10 +3124,10 @@
         }
       ],
       "broker_activity_chart": {
-        "path": "/api/v1/chart/PTRO.svg?date=2026-12-31&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
+        "path": "/api/v1/chart/PTRO.svg?date=2027-01-01&start=2026-07-01&brokers=AI%2CHP%2CAZ%2CBB%2CAK%2CXL%2CCC&featured=AI%2CHP%2CAZ%2CBB%2CAK",
         "period": {
           "start": "2026-07-01",
-          "end": "2026-12-31"
+          "end": "2027-01-01"
         },
         "flow_basis": "cumulative_net_lots_zero_anchored",
         "price_overlay": "daily_ohlc_candles",
@@ -3429,24 +3429,24 @@
           "candle_count": 127
         },
         "pluang_structural": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         },
         "pluang_today": {
-          "ok": false,
-          "status": 429,
+          "ok": true,
+          "status": 200,
           "skipped": false,
           "reason": null,
           "cache_hit": false,
           "cache_bypassed": true,
           "cache_ttl_policy_seconds": 600,
-          "capped": null
+          "capped": true
         }
       },
       "limitations": [
